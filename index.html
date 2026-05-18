@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, in& Mehndi Studioitial-scale=1.0">
+    <title>Fayaz Ahmad Khanday | Luxury Vlcc Pulwama  </title>
+    <meta name="description" content="Premium salon & mehndi studio in Pulwama, Kashmir. Hair, beard, bridal makeup, mehndi design by our expert female team. Owned by Fayaz Ahmad Khanday. Book today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lux: {
+                            orange: '#ff6b00',
+                            gold: '#d4a853',
+                            dark: '#0a0a0a',
+                            cream: '#f5f0e8',
+                            glass: 'rgba(255,255,255,0.06)',
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        sora: ['Sora', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --lux-orange: #ff6b00;
+            --lux-gold: #d4a853;
+            --lux-dark: #0a0a0a;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--lux-dark);
+            color: white;
+            overflow-x: hidden;
+            cursor: default;
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: var(--lux-orange); border-radius: 3px; }
+
+        .glass {
+            background: rgba(255,255,255,0.04);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        .glass-strong {
+            background: rgba(255,255,255,0.07);
+            backdrop-filter: blur(32px);
+            -webkit-backdrop-filter: blur(32px);
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .gradient-orange {
+            background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 40%, #ff6b00 100%);
+        }
+        .gradient-gold {
+            background: linear-gradient(135deg, #d4a853 0%, #f0c674 50%, #d4a853 100%);
+        }
+        .gradient-mesh {
+            background: 
+                radial-gradient(ellipse at 20% 30%, rgba(255,107,0,0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(212,168,83,0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(255,107,0,0.05) 0%, transparent 60%);
+        }
+        .text-gradient-orange {
+            background: linear-gradient(135deg, #ff6b00, #ff9500, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #d4a853, #f0c674, #d4a853);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glow-orange { box-shadow: 0 0 40px rgba(255,107,0,0.35), 0 0 80px rgba(255,107,0,0.15); }
+        .glow-border {
+            position: relative;
+        }
+        .glow-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border-radius: inherit;
+            background: linear-gradient(135deg, #ff6b00, #ff8c00, #ffd700, #ff6b00);
+            z-index: -1;
+            opacity: 0;
+            filter: blur(12px);
+            transition: opacity 0.4s ease;
+        }
+        .glow-border:hover::before { opacity: 0.7; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-18px) rotate(2deg); }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 25px rgba(255,107,0,0.25); }
+            50% { box-shadow: 0 0 50px rgba(255,107,0,0.55), 0 0 80px rgba(255,107,0,0.2); }
+        }
+        @keyframes scroll-down {
+            0% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(12px); opacity: 0.3; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes particle-float {
+            0% { transform: translateY(110vh) rotate(0deg) scale(0); opacity: 0; }
+            10% { opacity: 0.8; scale: 1; }
+            90% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) rotate(720deg) scale(0); opacity: 0; }
+        }
+        @keyframes rotate-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes breathe {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        @keyframes logo-spin {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+
+        .animate-float { animation: float 7s ease-in-out infinite; }
+        .animate-pulse-glow { animation: pulse-glow 3.5s ease-in-out infinite; }
+        .animate-scroll-down { animation: scroll-down 2.5s ease-in-out infinite; }
+        .animate-rotate-slow { animation: rotate-slow 20s linear infinite; }
+        .animate-breathe { animation: breathe 4s ease-in-out infinite; }
+
+        /* Loader */
+        .loader-overlay {
+            position: fixed;
+            inset: 0;
+            background: #0a0a0a;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 1s cubic-bezier(0.4,0,0.2,1), visibility 1s;
+        }
+        .loader-overlay.hidden { opacity: 0; visibility: hidden; }
+        .loader-ring {
+            width: 70px; height: 70px;
+            border: 2px solid transparent;
+            border-top-color: #ff6b00;
+            border-right-color: rgba(255,107,0,0.3);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .particle {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .cursor-glow {
+            position: fixed;
+            width: 350px; height: 350px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,107,0,0.12) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+            transform: translate(-50%, -50%);
+            transition: opacity 0.4s ease;
+        }
+
+        .service-card {
+            transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+            transform-style: preserve-3d;
+        }
+        .service-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 25px 70px rgba(255,107,0,0.25);
+        }
+
+        .pricing-card {
+            transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+        }
+        .pricing-card:hover {
+            transform: translateY(-18px);
+            box-shadow: 0 30px 90px rgba(255,107,0,0.2);
+        }
+        .pricing-card.popular {
+            border: 2px solid #ff6b00;
+            transform: scale(1.06);
+        }
+        .pricing-card.popular:hover {
+            transform: scale(1.09) translateY(-18px);
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            position: relative;
+            border-radius: 16px;
+        }
+        .gallery-item img {
+            transition: transform 0.8s cubic-bezier(0.4,0,0.2,1), filter 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.2);
+            filter: brightness(1.15) saturate(1.1);
+        }
+        .gallery-item .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+        }
+        .gallery-item:hover .overlay { opacity: 1; }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+        }
+        .mobile-menu.open { transform: translateX(0); }
+
+        .luxury-input {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: all 0.4s ease;
+        }
+        .luxury-input:focus {
+            border-color: #ff6b00;
+            box-shadow: 0 0 25px rgba(255,107,0,0.15), inset 0 0 20px rgba(255,107,0,0.05);
+            outline: none;
+            background: rgba(255,255,255,0.06);
+        }
+
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #ff6b00, #ffd700);
+            transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        .nav-link:hover::after { width: 100%; }
+
+        .hero-bg {
+            background:
+                radial-gradient(ellipse at 15% 40%, rgba(255,107,0,0.18) 0%, transparent 55%),
+                radial-gradient(ellipse at 85% 15%, rgba(212,168,83,0.12) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 85%, rgba(255,107,0,0.1) 0%, transparent 50%),
+                linear-gradient(180deg, #0a0a0a 0%, #0f0f0f 40%, #0a0a0a 100%);
+        }
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.96);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .lightbox.active { display: flex; opacity: 1; }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 88vh;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 0 60px rgba(255,107,0,0.2);
+        }
+
+        .success-popup {
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%) scale(0.85);
+            background: linear-gradient(145deg, #111, #1a1a1a);
+            border: 2px solid #ff6b00;
+            border-radius: 24px;
+            padding: 3rem;
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.5s cubic-bezier(0.34,1.56,0.64,1);
+            text-align: center;
+            min-width: 340px;
+            box-shadow: 0 0 60px rgba(255,107,0,0.2);
+        }
+        .success-popup.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .reveal { opacity: 0; transform: translateY(60px); }
+        .reveal-left { opacity: 0; transform: translateX(-60px); }
+        .reveal-right { opacity: 0; transform: translateX(60px); }
+        .reveal-scale { opacity: 0; transform: scale(0.85); }
+
+        .star-rating { color: #ff6b00; }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 58px; height: 58px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 26px;
+            z-index: 100;
+            box-shadow: 0 4px 25px rgba(37,211,102,0.4);
+            transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+            animation: pulse-glow 2.5s ease-in-out infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 8px 40px rgba(37,211,102,0.6);
+        }
+
+        .mehndi-card {
+            position: relative;
+            overflow: hidden;
+        }
+        .mehndi-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            padding: 2px;
+            background: linear-gradient(135deg, #ff6b00, #ff8c00, #ffd700);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            pointer-events: none;
+            z-index: 2;
+        }
+        .mehndi-card:hover::before { opacity: 1; }
+
+        /* Team Card */
+        .team-card {
+            transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+            position: relative;
+            overflow: hidden;
+        }
+        .team-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(255,107,0,0.2);
+        }
+        .team-card .team-img {
+            transition: transform 0.7s cubic-bezier(0.4,0,0.2,1);
+        }
+        .team-card:hover .team-img {
+            transform: scale(1.1);
+        }
+        .team-card .team-info {
+            position: absolute;
+            bottom: 0;
+            left: 0; right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 60%, transparent 100%);
+            padding: 2rem 1.5rem 1.5rem;
+            transform: translateY(20px);
+            opacity: 0.8;
+            transition: all 0.4s ease;
+        }
+        .team-card:hover .team-info {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        .team-card .team-social {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+            transform: translateY(10px);
+            opacity: 0;
+            transition: all 0.4s ease 0.1s;
+        }
+        .team-card:hover .team-social {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Salon Logo SVG */
+        .salon-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 48px; height: 48px;
+            position: relative;
+        }
+        .logo-icon svg {
+            width: 100%; height: 100%;
+            filter: drop-shadow(0 0 12px rgba(255,107,0,0.4));
+        }
+
+        /* Marquee */
+        .marquee-track {
+            display: flex;
+            gap: 2rem;
+            animation: marquee 30s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @media (max-width: 768px) {
+            .pricing-card.popular { transform: scale(1); }
+            .pricing-card.popular:hover { transform: scale(1.03) translateY(-12px); }
+        }
+
+        /* Noise texture overlay */
+        .noise {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9998;
+            opacity: 0.025;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body>
+    <!-- Noise Overlay -->
+    <div class="noise"></div>
+
+    <!-- Loader -->
+    <div class="loader-overlay" id="loader">
+        <div class="text-center">
+            <div class="loader-ring mx-auto mb-8"></div>
+            <div class="salon-logo justify-center mb-4">
+                <div class="logo-icon mx-auto">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="46" stroke="#ff6b00" stroke-width="2" fill="none"/>
+                        <circle cx="50" cy="50" r="38" stroke="#d4a853" stroke-width="1" fill="none" opacity="0.5"/>
+                        <path d="M35 30 Q50 20 65 30 Q70 50 65 70 Q50 80 35 70 Q30 50 35 30Z" fill="#ff6b00" opacity="0.9"/>
+                        <path d="M42 38 Q50 32 58 38 Q60 50 58 62 Q50 68 42 62 Q40 50 42 38Z" fill="#0a0a0a"/>
+                        <path d="M48 45 L52 45 L50 55Z" fill="#ff6b00"/>
+                        <path d="M30 25 L35 35 M70 25 L65 35" stroke="#d4a853" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M28 50 L22 50 M78 50 L72 50" stroke="#ff6b00" stroke-width="1.5" stroke-linecap="round"/>
+                        <text x="50" y="92" text-anchor="middle" fill="#ff6b00" font-size="8" font-family="Sora" font-weight="700">FK</text>
+                    </svg>
+                </div>
+            </div>
+            <h2 class="font-playfair text-3xl font-bold text-white mb-2 tracking-wide">Fayaz Khanday</h2>
+            <p class="text-lux-orange font-outfit text-sm tracking-[0.3em] uppercase">Luxury VLCC PULWAMA & Mehndi Studio</p>
+            <p class="text-white/30 text-xs mt-4 font-outfit">Pulwama, Kashmir</p>
+        </div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particles -->
+    <div id="particles" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="salon-logo group">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="46" stroke="#ff6b00" stroke-width="2.5" fill="none" class="group-hover:stroke-[#ffd700] transition-all duration-500"/>
+                            <circle cx="50" cy="50" r="38" stroke="#d4a853" stroke-width="1" fill="none" opacity="0.4"/>
+                            <path d="M35 30 Q50 20 65 30 Q70 50 65 70 Q50 80 35 70 Q30 50 35 30Z" fill="#ff6b00" opacity="0.85"/>
+                            <path d="M42 38 Q50 32 58 38 Q60 50 58 62 Q50 68 42 62 Q40 50 42 38Z" fill="#0a0a0a"/>
+                            <path d="M48 45 L52 45 L50 55Z" fill="#ff6b00"/>
+                            <path d="M30 25 L35 35 M70 25 L65 35" stroke="#d4a853" stroke-width="2" stroke-linecap="round"/>
+                            <text x="50" y="92" text-anchor="middle" fill="#ff6b00" font-size="8" font-family="Sora" font-weight="700">FK</text>
+                        </svg>
+                    </div>
+                    <div class="hidden sm:block">
+                        <h1 class="font-playfair text-xl font-bold text-white leading-none tracking-wide">Fayaz Khanday</h1>
+                        <p class="text-lux-orange text-[10px] font-outfit tracking-[0.25em] uppercase mt-0.5">Vlcc & Mehndi Studio</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center gap-7">
+                    <a href="#home" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">About</a>
+                    <a href="#team" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Our Team</a>
+                    <a href="#services" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Services</a>
+                    <a href="#mehndi" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Mehndi</a>
+                    <a href="#gallery" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Gallery</a>
+                    <a href="#pricing" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Pricing</a>
+                    <a href="#booking" class="nav-link text-white/70 hover:text-white text-sm font-medium transition-colors">Book Now</a>
+                </div>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-4">
+                    <a href="#booking" class="hidden md:inline-flex items-center gap-2 px-6 py-2.5 gradient-orange rounded-full text-white text-sm font-semibold hover:shadow-lg hover:shadow-orange-500/30 transition-all duration-300 hover:-translate-y-0.5">
+                        <i class="fas fa-calendar-check text-xs"></i>
+                        Book Now
+                    </a>
+                    <button id="mobileToggle" class="lg:hidden w-10 h-10 flex items-center justify-center text-white/70 hover:text-white transition-colors">
+                        <i class="fas fa-bars-staggered text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full glass-strong z-50 p-8">
+        <button id="mobileClose" class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center text-white/50 hover:text-white transition-colors">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+        <div class="mt-20 flex flex-col gap-5">
+            <a href="#home" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Home</a>
+            <a href="#about" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">About</a>
+            <a href="#team" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Our Team</a>
+            <a href="#services" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Services</a>
+            <a href="#mehndi" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Mehndi</a>
+            <a href="#gallery" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Gallery</a>
+            <a href="#pricing" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Pricing</a>
+            <a href="#testimonials" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Reviews</a>
+            <a href="#booking" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Book Appointment</a>
+            <a href="#contact" class="mobile-link text-white text-lg font-medium hover:text-lux-orange transition-colors">Contact</a>
+        </div>
+        <div class="absolute bottom-8 left-8 right-8">
+            <div class="flex gap-4 justify-center">
+                <a href="#" class="w-11 h-11 rounded-full glass flex items-center justify-center text-white/50 hover:text-lux-orange transition-all"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-11 h-11 rounded-full glass flex items-center justify-center text-white/50 hover:text-lux-orange transition-all"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-11 h-11 rounded-full glass flex items-center justify-center text-white/50 hover:text-lux-orange transition-all"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center hero-bg overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-16 left-8 w-80 h-80 bg-lux-orange/8 rounded-full blur-[100px] animate-float"></div>
+            <div class="absolute bottom-16 right-8 w-[28rem] h-[28rem] bg-lux-gold/6 rounded-full blur-[100px] animate-float" style="animation-delay: 3s;"></div>
+            <div class="absolute top-1/3 left-1/2 w-56 h-56 bg-lux-orange/5 rounded-full blur-[80px] animate-float" style="animation-delay: 5s;"></div>
+            <div class="absolute top-0 left-1/4 w-px h-full bg-gradient-to-b from-transparent via-lux-orange/15 to-transparent"></div>
+            <div class="absolute top-0 right-1/3 w-px h-full bg-gradient-to-b from-transparent via-lux-gold/10 to-transparent"></div>
+            <div class="absolute top-0 left-2/3 w-px h-full bg-gradient-to-b from-transparent via-lux-orange/8 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 w-full">
+            <div class="grid lg:grid-cols-2 gap-14 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass mb-8 hero-reveal">
+                        <span class="w-2 h-2 rounded-full bg-lux-orange animate-pulse"></span>
+                        <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Premium Salon & Mehndi Studio</span>
+                    </div>
+
+                    <h1 class="font-playfair text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-bold text-white leading-[1.05] mb-8 hero-reveal">
+                        Luxury Grooming<br>
+                        <span class="text-gradient-orange">Experience</span> in<br>
+                        <span class="text-gradient-gold">Pulwama</span>
+                    </h1>
+
+                    <p class="text-white/50 text-lg md:text-xl font-light max-w-lg mx-auto lg:mx-0 mb-10 hero-reveal leading-relaxed">
+                        Professional Hair, Beauty, Grooming & Mehndi Services by our expert female team. 
+                        <span class="text-lux-orange font-medium">Owned by Fayaz Ahmad Khanday</span>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start hero-reveal">
+                        <a href="#booking" class="group inline-flex items-center justify-center gap-3 px-8 py-4 gradient-orange rounded-full text-white font-semibold text-lg hover:shadow-2xl hover:shadow-orange-500/30 transition-all duration-500 hover:-translate-y-1">
+                            <i class="fas fa-calendar-check"></i>
+                            Book Appointment
+                            <i class="fas fa-arrow-right group-hover:translate-x-1.5 transition-transform"></i>
+                        </a>
+                        <a href="#services" class="group inline-flex items-center justify-center gap-3 px-8 py-4 glass rounded-full text-white font-semibold text-lg hover:bg-white/8 transition-all duration-500 hover:-translate-y-1 border border-white/15">
+                            <i class="fas fa-sparkles"></i>
+                            Explore Services
+                        </a>
+                    </div>
+
+                    <div class="flex gap-4 justify-center lg:justify-start mt-12 hero-reveal">
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 hover:-translate-y-1 border border-white/8">
+                            <i class="fab fa-instagram text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 hover:-translate-y-1 border border-white/8">
+                            <i class="fab fa-facebook-f text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 hover:-translate-y-1 border border-white/8">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 hover:-translate-y-1 border border-white/8">
+                            <i class="fab fa-youtube text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative flex justify-center lg:justify-end hero-reveal">
+                    <div class="relative">
+                        <div class="absolute -inset-5 bg-gradient-to-r from-lux-orange via-lux-gold to-lux-orange rounded-[2rem] opacity-25 blur-2xl animate-pulse-glow"></div>
+                        <div class="relative glass-strong rounded-[2rem] p-3 glow-border">
+                            <div class="relative rounded-xl overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=650&h=800&fit=crop&q=85" 
+                                     alt="Salon Interior" 
+                                     class="w-full max-w-lg h-auto object-cover"
+                                     loading="eager">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-5 left-5 right-5">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-12 h-12 rounded-full gradient-orange flex items-center justify-center shadow-lg shadow-orange-500/30">
+                                            <i class="fas fa-crown text-white text-sm"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-white font-semibold text-sm">Fayaz Ahmad Khanday</p>
+                                            <p class="text-lux-orange text-xs">Founder & Director</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="absolute -bottom-8 -left-8 glass-strong rounded-2xl px-5 py-4 animate-float shadow-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full gradient-orange flex items-center justify-center">
+                                    <i class="fas fa-star text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <p class="text-white font-bold text-xl">4.9</p>
+                                    <p class="text-white/40 text-xs">Customer Rating</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="absolute -top-6 -right-6 glass-strong rounded-2xl px-5 py-4 animate-float shadow-xl" style="animation-delay: 1.5s;">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full gradient-gold flex items-center justify-center">
+                                    <i class="fas fa-users text-white text-xs"></i>
+                                </div>
+                                <div>
+                                    <p class="text-white font-bold text-xl">10+</p>
+                                    <p class="text-white/40 text-xs">Expert Stylists</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-scroll-down">
+            <span class="text-white/30 text-[10px] tracking-[0.3em] uppercase font-outfit">Scroll</span>
+            <div class="w-6 h-10 rounded-full border border-white/15 flex items-start justify-center p-1.5">
+                <div class="w-1 h-2.5 rounded-full bg-lux-orange"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Brands -->
+    <div class="relative py-8 border-y border-white/5 overflow-hidden">
+        <div class="marquee-track">
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Premium Hair Care</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Bridal Mehndi Experts</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Luxury Grooming</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Professional Makeup</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Kashmiri Tradition</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Modern Styling</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Premium Hair Care</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Bridal Mehndi Experts</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Luxury Grooming</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Professional Makeup</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Kashmiri Tradition</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+            <span class="text-white/20 text-sm font-outfit tracking-[0.2em] uppercase whitespace-nowrap">Modern Styling</span>
+            <span class="text-lux-orange/40 text-sm">◆</span>
+        </div>
+    </div>
+
+    <!-- About Owner Section -->
+    <section id="about" class="relative py-28 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 gradient-mesh"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="relative reveal-left">
+                    <div class="absolute -inset-8 bg-gradient-to-r from-lux-orange/15 to-lux-gold/15 rounded-[2.5rem] blur-3xl"></div>
+                    <div class="relative">
+                        <div class="relative rounded-[2rem] overflow-hidden glow-border">
+                            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=720&fit=crop&q=85" 
+                                 alt="Fayaz Ahmad Khanday - Salon Owner" 
+                                 class="w-full h-auto object-cover"
+                                 loading="lazy">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 w-36 h-36 border-2 border-lux-orange/20 rounded-2xl"></div>
+                        <div class="absolute -top-6 -left-6 w-28 h-28 border-2 border-lux-gold/20 rounded-full"></div>
+
+                        <div class="absolute bottom-8 left-8 glass-strong rounded-2xl px-6 py-4 shadow-2xl">
+                            <p class="text-white font-playfair text-lg italic">"Beauty is an art, and we are the artists."</p>
+                            <p class="text-lux-orange text-xs mt-1 font-outfit tracking-wider uppercase">— Fayaz Ahmad Khanday</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                        <i class="fas fa-user-tie text-lux-orange text-sm"></i>
+                        <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">About The Founder</span>
+                    </div>
+
+                    <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 leading-tight">
+                        Meet <span class="text-gradient-orange">Fayaz Ahmad</span><br>
+                        <span class="text-gradient-gold">Khanday</span>
+                    </h2>
+
+                    <p class="text-white/50 text-lg leading-relaxed mb-6">
+                        From the heart of <span class="text-lux-orange font-medium">Kandizal, Pampore, Kashmir</span>, Fayaz Ahmad Khanday envisioned a premium grooming destination in Pulwama that brings international standards to local artistry.
+                    </p>
+
+                    <p class="text-white/50 text-lg leading-relaxed mb-6">
+                        As the <span class="text-white font-medium">Founder and Director</span>, Fayaz has built a team of highly skilled female professionals who specialize in everything from intricate bridal mehndi to contemporary hair styling. He oversees operations, ensures quality, and personally curates every aspect of the salon experience.
+                    </p>
+
+                    <p class="text-white/50 text-lg leading-relaxed mb-10">
+                        While Fayaz manages the business and client relationships, our talented <span class="text-lux-gold font-medium">female team of expert stylists and mehndi artists</span> deliver the actual services — bringing passion, precision, and perfection to every appointment.
+                    </p>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+                        <div class="glass rounded-2xl p-5 text-center hover:border-lux-orange/40 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-xl gradient-orange flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-smile text-white text-sm"></i>
+                            </div>
+                            <p class="text-2xl font-bold text-white counter" data-target="5000">0</p>
+                            <p class="text-white/40 text-xs mt-1">Happy Clients</p>
+                        </div>
+                        <div class="glass rounded-2xl p-5 text-center hover:border-lux-orange/40 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-xl gradient-orange flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-cut text-white text-sm"></i>
+                            </div>
+                            <p class="text-2xl font-bold text-white counter" data-target="15000">0</p>
+                            <p class="text-white/40 text-xs mt-1">Services Done</p>
+                        </div>
+                        <div class="glass rounded-2xl p-5 text-center hover:border-lux-gold/40 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-heart text-white text-sm"></i>
+                            </div>
+                            <p class="text-2xl font-bold text-white counter" data-target="800">0</p>
+                            <p class="text-white/40 text-xs mt-1">Bridal Orders</p>
+                        </div>
+                        <div class="glass rounded-2xl p-5 text-center hover:border-lux-gold/40 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-hand-sparkles text-white text-sm"></i>
+                            </div>
+                            <p class="text-2xl font-bold text-white counter" data-target="1200">0</p>
+                            <p class="text-white/40 text-xs mt-1">Mehndi Designs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="team" class="relative py-28 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-lux-orange/8 via-transparent to-lux-orange/5"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-users text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">The Artists Behind The Magic</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Meet Our <span class="text-gradient-orange">Expert Team</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Our talented female professionals bring years of experience, creativity, and passion to every service. Trained under Fayaz Ahmad Khanday's vision of excellence.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=400&h=500&fit=crop&q=80" 
+                             alt="Nazia Begum - Senior Mehndi Artist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Nazia Begum</h3>
+                            <p class="text-lux-orange text-sm font-medium">Senior Mehndi Artist</p>
+                            <p class="text-white/50 text-xs mt-1">8+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&h=500&fit=crop&q=80" 
+                             alt="Shabina Akhtar - Bridal Makeup Expert" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Shabina Akhtar</h3>
+                            <p class="text-lux-orange text-sm font-medium">Bridal Makeup Expert</p>
+                            <p class="text-white/50 text-xs mt-1">6+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=500&fit=crop&q=80" 
+                             alt="Rukhsana Jan - Hair Stylist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Rukhsana Jan</h3>
+                            <p class="text-lux-orange text-sm font-medium">Senior Hair Stylist</p>
+                            <p class="text-white/50 text-xs mt-1">7+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=500&fit=crop&q=80" 
+                             alt="Irfana Bano - Skin Care Specialist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Irfana Bano</h3>
+                            <p class="text-lux-orange text-sm font-medium">Skin Care Specialist</p>
+                            <p class="text-white/50 text-xs mt-1">5+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 5 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400&h=500&fit=crop&q=80" 
+                             alt="Tahira Sheikh - Nail & Spa Expert" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Tahira Sheikh</h3>
+                            <p class="text-lux-orange text-sm font-medium">Nail & Spa Expert</p>
+                            <p class="text-white/50 text-xs mt-1">4+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 6 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400&h=500&fit=crop&q=80" 
+                             alt="Nusrat Jahan - Arabic Mehndi Artist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Nusrat Jahan</h3>
+                            <p class="text-lux-orange text-sm font-medium">Arabic Mehndi Artist</p>
+                            <p class="text-white/50 text-xs mt-1">6+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 7 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop&q=80" 
+                             alt="Farah Malik - Party Makeup Artist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Farah Malik</h3>
+                            <p class="text-lux-orange text-sm font-medium">Party Makeup Artist</p>
+                            <p class="text-white/50 text-xs mt-1">5+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 8 -->
+                <div class="team-card glass-strong rounded-3xl overflow-hidden reveal">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop&q=80" 
+                             alt="Saima Bhat - Hair Color Specialist" 
+                             class="team-img w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="team-info">
+                            <h3 class="font-sora text-xl font-bold text-white">Saima Bhat</h3>
+                            <p class="text-lux-orange text-sm font-medium">Hair Color Specialist</p>
+                            <p class="text-white/50 text-xs mt-1">4+ Years Experience</p>
+                            <div class="team-social">
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-instagram text-xs"></i></a>
+                                <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/60 hover:text-lux-orange hover:bg-white/20 transition-all"><i class="fab fa-whatsapp text-xs"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="relative py-28 md:py-36">
+        <div class="absolute inset-0 bg-gradient-to-b from-lux-orange/5 via-transparent to-lux-orange/5"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-sparkles text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">What We Offer</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Premium <span class="text-gradient-orange">Services</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Experience world-class grooming and beauty services crafted with precision by our expert female team
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-cut text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Hair Cutting</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Precision cuts tailored to your face shape and personal style by our expert stylists.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-wind text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Hair Styling</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Trendy styles from classic to contemporary for every occasion.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-user text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Beard Styling</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Expert beard shaping, trimming, and grooming for a sharp look.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-spa text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Hair Spa</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Rejuvenating treatments to nourish and revitalize your hair.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-face-smile text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Facial Treatment</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Luxury facials for radiant, glowing, and healthy skin.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-hand-dots text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Skin Care</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Advanced skin treatments for a flawless complexion.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-wand-magic-sparkles text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Keratin Treatment</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Smooth, frizz-free, and silky hair with premium keratin.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-water text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Smoothening</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Permanent hair straightening for sleek, manageable hair.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-palette text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Hair Coloring</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Vibrant colors, highlights, and balayage by expert colorists.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-crown text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Bridal Makeup</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Stunning bridal transformations for your special day.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-glass-cheers text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Party Makeup</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Glamorous looks for parties, events, and celebrations.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-user-tie text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Groom Makeup</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Dapper groom styling for a confident wedding look.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-hand-sparkles text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Manicure & Pedicure</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Luxury hand and foot care for polished perfection.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-hand text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Head Massage</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Relaxing therapeutic massage for stress relief and hair health.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-child text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Kids Haircut</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Gentle, fun, and stylish haircuts for little ones.</p>
+                </div>
+
+                <div class="service-card glass rounded-2xl p-7 reveal group cursor-pointer">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-yellow-500/15">
+                        <i class="fas fa-razor text-white text-lg"></i>
+                    </div>
+                    <h3 class="font-sora text-lg font-semibold text-white mb-2">Shaving</h3>
+                    <p class="text-white/40 text-sm leading-relaxed">Classic straight razor shave for the smoothest finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mehndi Section -->
+    <section id="mehndi" class="relative py-28 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-lux-orange/10 via-lux-dark to-lux-orange/8"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-hand-sparkles text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Mehndi Artistry</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Exclusive <span class="text-gradient-orange">Mehndi</span> Showcase
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Traditional Kashmiri artistry meets modern design. Every pattern is hand-crafted by our expert female mehndi artists.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="mehndi-card glass-strong rounded-3xl overflow-hidden reveal group cursor-pointer">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1596464716127-f9a8759f17cd?w=500&h=450&fit=crop&q=85" 
+                             alt="Bridal Mehndi by Nazia Begum" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                             loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-7 left-7 right-7">
+                            <div class="flex items-center gap-2 mb-3">
+                                <i class="fas fa-crown text-lux-gold text-sm"></i>
+                                <span class="text-lux-gold text-xs font-outfit tracking-[0.15em] uppercase">Signature</span>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-white mb-2">Bridal Mehndi</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Intricate full-hand designs crafted by Nazia Begum for the most special day of your life.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mehndi-card glass-strong rounded-3xl overflow-hidden reveal group cursor-pointer">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1604605801370-3396f9bd9df0?w=500&h=450&fit=crop&q=85" 
+                             alt="Arabic Mehndi by Nusrat Jahan" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                             loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-7 left-7 right-7">
+                            <div class="flex items-center gap-2 mb-3">
+                                <i class="fas fa-star text-lux-orange text-sm"></i>
+                                <span class="text-lux-orange text-xs font-outfit tracking-[0.15em] uppercase">Trending</span>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-white mb-2">Arabic Mehndi</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Bold, flowing patterns with floral motifs by Nusrat Jahan — modern and elegant.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mehndi-card glass-strong rounded-3xl overflow-hidden reveal group cursor-pointer">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=500&h=450&fit=crop&q=85" 
+                             alt="Modern Mehndi Art by Team" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                             loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-7 left-7 right-7">
+                            <div class="flex items-center gap-2 mb-3">
+                                <i class="fas fa-gem text-lux-gold text-sm"></i>
+                                <span class="text-lux-gold text-xs font-outfit tracking-[0.15em] uppercase">Exclusive</span>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-white mb-2">Modern Mehndi Art</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Contemporary fusion designs blending tradition with innovation by our creative team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative reveal">
+                <div class="flex gap-5 overflow-x-auto pb-5 snap-x snap-mandatory scrollbar-hide" id="mehndiSlider">
+                    <div class="snap-center flex-shrink-0 w-72 h-96 rounded-2xl overflow-hidden group cursor-pointer shadow-2xl shadow-black/40">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=400&h=550&fit=crop&q=85" 
+                             alt="Mehndi Design 1" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-600"
+                             loading="lazy">
+                    </div>
+                    <div class="snap-center flex-shrink-0 w-72 h-96 rounded-2xl overflow-hidden group cursor-pointer shadow-2xl shadow-black/40">
+                        <img src="https://images.unsplash.com/photo-1596464716127-f9a8759f17cd?w=400&h=550&fit=crop&q=85" 
+                             alt="Mehndi Design 2" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-600"
+                             loading="lazy">
+                    </div>
+                    <div class="snap-center flex-shrink-0 w-72 h-96 rounded-2xl overflow-hidden group cursor-pointer shadow-2xl shadow-black/40">
+                        <img src="https://images.unsplash.com/photo-1604605801370-3396f9bd9df0?w=400&h=550&fit=crop&q=85" 
+                             alt="Mehndi Design 3" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-600"
+                             loading="lazy">
+                    </div>
+                    <div class="snap-center flex-shrink-0 w-72 h-96 rounded-2xl overflow-hidden group cursor-pointer shadow-2xl shadow-black/40">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=400&h=550&fit=crop&q=85" 
+                             alt="Mehndi Design 4" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-600"
+                             loading="lazy">
+                    </div>
+                    <div class="snap-center flex-shrink-0 w-72 h-96 rounded-2xl overflow-hidden group cursor-pointer shadow-2xl shadow-black/40">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=400&h=550&fit=crop&q=85" 
+                             alt="Mehndi Design 5" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-600"
+                             loading="lazy">
+                    </div>
+                </div>
+
+                <button id="mehndiPrev" class="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass-strong flex items-center justify-center text-white hover:text-lux-orange transition-colors z-10 shadow-xl">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="mehndiNext" class="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass-strong flex items-center justify-center text-white hover:text-lux-orange transition-colors z-10 shadow-xl">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="relative py-28 md:py-36">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-images text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Our Work</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Interactive <span class="text-gradient-orange">Gallery</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Browse through our portfolio of stunning transformations and salon artistry
+                </p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-14 reveal">
+                <button class="gallery-filter active px-6 py-2.5 rounded-full glass text-white text-sm font-medium hover:bg-lux-orange/15 transition-all border border-lux-orange/40" data-filter="all">All</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="hair">Hair</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="beard">Beard</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="bridal">Bridal</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="mehndi">Mehndi</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="makeup">Makeup</button>
+                <button class="gallery-filter px-6 py-2.5 rounded-full glass text-white/50 text-sm font-medium hover:bg-lux-orange/15 hover:text-white transition-all border border-white/8" data-filter="interior">Interior</button>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="galleryGrid">
+                <div class="gallery-item reveal" data-category="hair">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&h=520&fit=crop&q=85" alt="Hair Styling" class="w-full h-72 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-cut mr-2"></i>Hair Styling</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="beard">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400&h=300&fit=crop&q=85" alt="Beard Styling" class="w-full h-52 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-user mr-2"></i>Beard Styling</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=400&h=400&fit=crop&q=85" alt="Bridal Makeup" class="w-full h-60 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-crown mr-2"></i>Bridal Makeup</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="mehndi">
+                    <img src="https://images.unsplash.com/photo-1596464716127-f9a8759f17cd?w=400&h=520&fit=crop&q=85" alt="Mehndi Design" class="w-full h-72 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-hand-sparkles mr-2"></i>Mehndi Design</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="makeup">
+                    <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=400&h=300&fit=crop&q=85" alt="Party Makeup" class="w-full h-52 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-glass-cheers mr-2"></i>Party Makeup</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&h=400&fit=crop&q=85" alt="Salon Interior" class="w-full h-60 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-store mr-2"></i>Salon Interior</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="hair">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&h=300&fit=crop&q=85" alt="Hair Coloring" class="w-full h-52 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-palette mr-2"></i>Hair Coloring</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&h=520&fit=crop&q=85" alt="Bridal Look" class="w-full h-72 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-heart mr-2"></i>Bridal Look</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="beard">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&h=400&fit=crop&q=85" alt="Groom Styling" class="w-full h-60 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-user-tie mr-2"></i>Groom Styling</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="mehndi">
+                    <img src="https://images.unsplash.com/photo-1604605801370-3396f9bd9df0?w=400&h=300&fit=crop&q=85" alt="Arabic Mehndi" class="w-full h-52 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-star mr-2"></i>Arabic Mehndi</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="makeup">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&h=520&fit=crop&q=85" alt="Makeup Art" class="w-full h-72 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-wand-magic-sparkles mr-2"></i>Makeup Art</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=400&h=400&fit=crop&q=85" alt="Luxury Interior" class="w-full h-60 object-cover" loading="lazy">
+                    <div class="overlay"><span class="text-white font-semibold text-sm"><i class="fas fa-gem mr-2"></i>Luxury Interior</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="relative py-28 md:py-36">
+        <div class="absolute inset-0 bg-gradient-to-b from-lux-orange/5 via-transparent to-lux-orange/5"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-tag text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Pricing Plans</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Luxury <span class="text-gradient-orange">Packages</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Transparent pricing for premium services. Choose the package that suits your style.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
+                <div class="pricing-card glass rounded-3xl p-8 reveal">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-orange flex items-center justify-center mx-auto mb-5 shadow-lg shadow-orange-500/20">
+                            <i class="fas fa-cut text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Basic Grooming</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-white">₹499</span>
+                            <span class="text-white/40">/session</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Haircut & Styling</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Beard Trim</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Face Wash</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Head Massage (10 min)</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full border border-lux-orange/40 text-lux-orange text-center font-semibold hover:bg-lux-orange hover:text-white transition-all duration-300">Choose Plan</a>
+                </div>
+
+                <div class="pricing-card popular glass-strong rounded-3xl p-8 reveal relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-5 py-1.5 gradient-orange rounded-full text-white text-[11px] font-bold tracking-wider uppercase shadow-lg shadow-orange-500/30">
+                        Most Popular
+                    </div>
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-gold flex items-center justify-center mx-auto mb-5 shadow-lg shadow-yellow-500/20">
+                            <i class="fas fa-star text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Premium Package</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-gradient-gold">₹1,499</span>
+                            <span class="text-white/40">/session</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Haircut & Advanced Styling</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Beard Styling & Shave</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Luxury Facial</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Hair Spa Treatment</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Manicure & Pedicure</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Head Massage (30 min)</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full gradient-orange text-white text-center font-semibold hover:shadow-xl hover:shadow-orange-500/30 transition-all duration-300">Choose Plan</a>
+                </div>
+
+                <div class="pricing-card glass rounded-3xl p-8 reveal">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-orange flex items-center justify-center mx-auto mb-5 shadow-lg shadow-orange-500/20">
+                            <i class="fas fa-crown text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Bridal Package</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-white">₹4,999</span>
+                            <span class="text-white/40">/package</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Bridal Makeup (Full)</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Bridal Mehndi (Both Hands)</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Hair Styling & Setting</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Saree/Dress Draping</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Jewelry Setting</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full border border-lux-orange/40 text-lux-orange text-center font-semibold hover:bg-lux-orange hover:text-white transition-all duration-300">Choose Plan</a>
+                </div>
+
+                <div class="pricing-card glass rounded-3xl p-8 reveal">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-gold flex items-center justify-center mx-auto mb-5 shadow-lg shadow-yellow-500/20">
+                            <i class="fas fa-user-tie text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Groom Package</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-white">₹2,499</span>
+                            <span class="text-white/40">/package</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Groom Makeup & Styling</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Haircut & Premium Styling</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Beard Design & Shave</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Facial & Skin Prep</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full border border-lux-orange/40 text-lux-orange text-center font-semibold hover:bg-lux-orange hover:text-white transition-all duration-300">Choose Plan</a>
+                </div>
+
+                <div class="pricing-card glass rounded-3xl p-8 reveal">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-orange flex items-center justify-center mx-auto mb-5 shadow-lg shadow-orange-500/20">
+                            <i class="fas fa-hand-sparkles text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Mehndi Package</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-white">₹999</span>
+                            <span class="text-white/40">/session</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Full Hand Mehndi</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Arabic/Modern Design</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Natural Henna Paste</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-orange text-xs"></i><span>Aftercare Kit Included</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full border border-lux-orange/40 text-lux-orange text-center font-semibold hover:bg-lux-orange hover:text-white transition-all duration-300">Choose Plan</a>
+                </div>
+
+                <div class="pricing-card glass rounded-3xl p-8 reveal">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 rounded-2xl gradient-gold flex items-center justify-center mx-auto mb-5 shadow-lg shadow-yellow-500/20">
+                            <i class="fas fa-spa text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-sora text-xl font-bold text-white mb-2">Hair Spa</h3>
+                        <div class="flex items-baseline justify-center gap-1">
+                            <span class="text-4xl font-bold text-white">₹799</span>
+                            <span class="text-white/40">/session</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Deep Conditioning</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Hot Oil Treatment</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Steam Therapy</span></li>
+                        <li class="flex items-center gap-3 text-white/50 text-sm"><i class="fas fa-check text-lux-gold text-xs"></i><span>Head & Neck Massage</span></li>
+                    </ul>
+                    <a href="#booking" class="block w-full py-3.5 rounded-full border border-lux-orange/40 text-lux-orange text-center font-semibold hover:bg-lux-orange hover:text-white transition-all duration-300">Choose Plan</a>
+                </div>
+            </div>
+
+            <div class="mt-14 text-center reveal">
+                <div class="inline-flex items-center gap-4 glass-strong rounded-2xl px-8 py-5 glow-border shadow-2xl">
+                    <div class="w-14 h-14 rounded-full gradient-orange flex items-center justify-center shadow-lg shadow-orange-500/20">
+                        <i class="fas fa-gift text-white text-xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-white font-semibold text-lg">Monthly Special Offer</p>
+                        <p class="text-lux-orange text-sm">Get 20% off on all bridal packages this month!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="relative py-28 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-lux-orange/5 to-transparent"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-quote-left text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Testimonials</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    What Our <span class="text-gradient-orange">Clients</span> Say
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Real stories from real clients who experienced our luxury services
+                </p>
+            </div>
+
+            <div class="relative reveal">
+                <div id="testimonialSlider" class="overflow-hidden">
+                    <div id="testimonialTrack" class="flex transition-transform duration-700">
+                        <div class="testimonial-slide flex-shrink-0 w-full px-4">
+                            <div class="glass-strong rounded-3xl p-10 md:p-14 text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-8 border-2 border-lux-orange/40 shadow-xl shadow-orange-500/10">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&q=80" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="star-rating flex justify-center gap-1.5 mb-6">
+                                    <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                                </div>
+                                <p class="text-white/60 text-lg leading-relaxed mb-8 italic font-light">
+                                    "Nazia did my bridal mehndi and it was absolutely stunning. The intricate designs were beyond my imagination. Everyone at my wedding was amazed. Fayaz bhai's team is truly the best in Pulwama!"
+                                </p>
+                                <h4 class="text-white font-semibold text-lg">Ayesha Bhat</h4>
+                                <p class="text-lux-orange text-sm mt-1">Bridal Client — Pampore</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide flex-shrink-0 w-full px-4">
+                            <div class="glass-strong rounded-3xl p-10 md:p-14 text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-8 border-2 border-lux-orange/40 shadow-xl shadow-orange-500/10">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&q=80" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="star-rating flex justify-center gap-1.5 mb-6">
+                                    <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                                </div>
+                                <p class="text-white/60 text-lg leading-relaxed mb-8 italic font-light">
+                                    "Best salon experience in Pulwama! Rukhsana did an amazing job on my haircut and beard styling. The ambiance is premium and the service is top-notch. Fayaz bhai has built something special here."
+                                </p>
+                                <h4 class="text-white font-semibold text-lg">Imran Khan</h4>
+                                <p class="text-lux-orange text-sm mt-1">Regular Client — Pulwama</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide flex-shrink-0 w-full px-4">
+                            <div class="glass-strong rounded-3xl p-10 md:p-14 text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-8 border-2 border-lux-orange/40 shadow-xl shadow-orange-500/10">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&q=80" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="star-rating flex justify-center gap-1.5 mb-6">
+                                    <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star-half-alt text-sm"></i>
+                                </div>
+                                <p class="text-white/60 text-lg leading-relaxed mb-8 italic font-light">
+                                    "Nusrat's Arabic mehndi designs are out of this world! I got it done for Eid and the color came out so rich and dark. The whole team is so talented. Highly recommend Fayaz Khanday Salon!"
+                                </p>
+                                <h4 class="text-white font-semibold text-lg">Sana Mir</h4>
+                                <p class="text-lux-orange text-sm mt-1">Mehndi Client — Srinagar</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide flex-shrink-0 w-full px-4">
+                            <div class="glass-strong rounded-3xl p-10 md:p-14 text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-8 border-2 border-lux-orange/40 shadow-xl shadow-orange-500/10">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&q=80" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="star-rating flex justify-center gap-1.5 mb-6">
+                                    <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                                </div>
+                                <p class="text-white/60 text-lg leading-relaxed mb-8 italic font-light">
+                                    "Got the groom package before my wedding. Shabina did my makeup and the team made me look absolutely dapper! The facial and hair styling were perfect. Thank you Fayaz bhai and team!"
+                                </p>
+                                <h4 class="text-white font-semibold text-lg">Tariq Ahmad</h4>
+                                <p class="text-lux-orange text-sm mt-1">Groom Client — Pampore</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center gap-3 mt-10">
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-lux-orange transition-all" data-index="0"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-white/20 hover:bg-lux-orange/40 transition-all" data-index="1"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-white/20 hover:bg-lux-orange/40 transition-all" data-index="2"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-white/20 hover:bg-lux-orange/40 transition-all" data-index="3"></button>
+                </div>
+
+                <button id="testPrev" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 w-12 h-12 rounded-full glass-strong flex items-center justify-center text-white hover:text-lux-orange transition-colors hidden md:flex shadow-xl">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="testNext" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 w-12 h-12 rounded-full glass-strong flex items-center justify-center text-white hover:text-lux-orange transition-colors hidden md:flex shadow-xl">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="relative py-28 md:py-36">
+        <div class="absolute inset-0 bg-gradient-to-b from-lux-orange/10 via-lux-dark to-lux-orange/8"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-calendar-check text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Book Now</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Book Your <span class="text-gradient-orange">Appointment</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Reserve your spot for a luxury grooming experience. We will confirm your booking shortly.
+                </p>
+            </div>
+
+            <div class="glass-strong rounded-3xl p-8 md:p-14 reveal glow-border shadow-2xl shadow-black/30">
+                <form id="bookingForm" class="space-y-7">
+                    <div class="grid md:grid-cols-2 gap-7">
+                        <div>
+                       <input type="hidden" name="access_key" value="b422e67b-baf1-432d-8d80-46022461b455">
+                            <label class="block text-white/50 text-sm font-medium mb-2.5">Full Name</label>
+                            <input type="text" id="bookName" required 
+                                   class="luxury-input w-full px-5 py-4 rounded-xl text-white placeholder-white/20 text-sm"
+                                   placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label class="block text-white/50 text-sm font-medium mb-2.5">Phone Number</label>
+                            <input type="tel" id="bookPhone" required 
+                                   class="luxury-input w-full px-5 py-4 rounded-xl text-white placeholder-white/20 text-sm"
+                                   placeholder="Enter your phone number">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-white/50 text-sm font-medium mb-2.5">Select Service</label>
+                        <select id="bookService" required 
+                                class="luxury-input w-full px-5 py-4 rounded-xl text-white text-sm bg-transparent">
+                            <option value="" class="bg-lux-dark">Choose a service...</option>
+                            <option value="haircut" class="bg-lux-dark">Hair Cutting</option>
+                            <option value="styling" class="bg-lux-dark">Hair Styling</option>
+                            <option value="beard" class="bg-lux-dark">Beard Styling</option>
+                            <option value="facial" class="bg-lux-dark">Facial Treatment</option>
+                            <option value="bridal" class="bg-lux-dark">Bridal Makeup</option>
+                            <option value="party" class="bg-lux-dark">Party Makeup</option>
+                            <option value="groom" class="bg-lux-dark">Groom Package</option>
+                            <option value="mehndi" class="bg-lux-dark">Mehndi Design</option>
+                            <option value="bridal-mehndi" class="bg-lux-dark">Bridal Mehndi</option>
+                            <option value="spa" class="bg-lux-dark">Hair Spa</option>
+                            <option value="manipedi" class="bg-lux-dark">Manicure & Pedicure</option>
+                            <option value="other" class="bg-lux-dark">Other Service</option>
+                        </select>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-7">
+                        <div>
+                            <label class="block text-white/50 text-sm font-medium mb-2.5">Preferred Date</label>
+                            <input type="date" id="bookDate" required 
+                                   class="luxury-input w-full px-5 py-4 rounded-xl text-white text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-white/50 text-sm font-medium mb-2.5">Preferred Time</label>
+                            <select id="bookTime" required 
+                                    class="luxury-input w-full px-5 py-4 rounded-xl text-white text-sm bg-transparent">
+                                <option value="" class="bg-lux-dark">Select time...</option>
+                                <option value="10:00" class="bg-lux-dark">10:00 AM</option>
+                                <option value="11:00" class="bg-lux-dark">11:00 AM</option>
+                                <option value="12:00" class="bg-lux-dark">12:00 PM</option>
+                                <option value="13:00" class="bg-lux-dark">1:00 PM</option>
+                                <option value="14:00" class="bg-lux-dark">2:00 PM</option>
+                                <option value="15:00" class="bg-lux-dark">3:00 PM</option>
+                                <option value="16:00" class="bg-lux-dark">4:00 PM</option>
+                                <option value="17:00" class="bg-lux-dark">5:00 PM</option>
+                                <option value="18:00" class="bg-lux-dark">6:00 PM</option>
+                                <option value="19:00" class="bg-lux-dark">7:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-white/50 text-sm font-medium mb-2.5">Special Message (Optional)</label>
+                        <textarea id="bookMessage" rows="4" 
+                                  class="luxury-input w-full px-5 py-4 rounded-xl text-white placeholder-white/20 text-sm resize-none"
+                                  placeholder="Any specific requirements or requests..."></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn"
+                            class="w-full py-4 gradient-orange rounded-xl text-white font-bold text-lg hover:shadow-2xl hover:shadow-orange-500/30 transition-all duration-500 hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Confirm Booking</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="relative py-28 md:py-36">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <i class="fas fa-map-marker-alt text-lux-orange text-sm"></i>
+                    <span class="text-lux-orange text-xs font-outfit tracking-[0.2em] uppercase">Visit Us</span>
+                </div>
+                <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5">
+                    Contact & <span class="text-gradient-orange">Location</span>
+                </h2>
+                <p class="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+                    Visit our premium Vlcc  in Pulwama for an unforgettable grooming experience
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-14 items-start">
+                <div class="space-y-6 reveal">
+                    <div class="glass rounded-2xl p-7 flex items-start gap-5 hover:border-lux-orange/30 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center flex-shrink-0 shadow-lg shadow-orange-500/15 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-map-marker-alt text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg mb-1">Salon Address</h4>
+                            <p class="text-white/40 text-sm leading-relaxed">Pulwama, Kashmir<br>Near Main Market, J&K 192301</p>
+                        </div>
+                    </div>
+
+                    <div class="glass rounded-2xl p-7 flex items-start gap-5 hover:border-lux-orange/30 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center flex-shrink-0 shadow-lg shadow-orange-500/15 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-user text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg mb-1">Owner</h4>
+                            <p class="text-white/40 text-sm leading-relaxed">Fayaz Ahmad Khanday<br>Founder & Director</p>
+                        </div>
+                    </div>
+
+                    <div class="glass rounded-2xl p-7 flex items-start gap-5 hover:border-lux-gold/30 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0 shadow-lg shadow-yellow-500/15 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-phone text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg mb-1">Phone</h4>
+                            <p class="text-white/40 text-sm leading-relaxed">+91 98765 43210<br>Available 9 AM - 9 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="glass rounded-2xl p-7 flex items-start gap-5 hover:border-lux-gold/30 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0 shadow-lg shadow-yellow-500/15 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-envelope text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg mb-1">Email</h4>
+                            <p class="text-white/40 text-sm leading-relaxed">fayazsalon@gmail.com<br>b422e67b-baf1-432d-8d80-46022461b455</p>
+                        </div>
+                    </div>
+
+                    <div class="glass rounded-2xl p-7 flex items-start gap-5 hover:border-lux-orange/30 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-xl gradient-orange flex items-center justify-center flex-shrink-0 shadow-lg shadow-orange-500/15 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-clock text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg mb-1">Working Hours</h4>
+                            <p class="text-white/40 text-sm leading-relaxed">Monday - Sunday<br>9:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 pt-4">
+                        <a href="#" class="w-14 h-14 rounded-xl glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 border border-white/8"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="w-14 h-14 rounded-xl glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 border border-white/8"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="w-14 h-14 rounded-xl glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 border border-white/8"><i class="fab fa-whatsapp text-xl"></i></a>
+                        <a href="#" class="w-14 h-14 rounded-xl glass flex items-center justify-center text-white/40 hover:text-lux-orange hover:border-lux-orange/40 transition-all duration-300 border border-white/8"><i class="fab fa-youtube text-xl"></i></a>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <div class="glass-strong rounded-3xl overflow-hidden glow-border h-full min-h-[450px] shadow-2xl shadow-black/30">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.715220363292!2d74.9167!3d33.9833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDU5JzAwLjAiTiA3NMKwNTUnMDAuMCJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 450px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="rounded-3xl">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-20 border-t border-white/5">
+        <div class="absolute inset-0 bg-gradient-to-t from-lux-orange/8 to-transparent"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-14 mb-16">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="46" stroke="#ff6b00" stroke-width="2.5" fill="none"/>
+                                <circle cx="50" cy="50" r="38" stroke="#d4a853" stroke-width="1" fill="none" opacity="0.4"/>
+                                <path d="M35 30 Q50 20 65 30 Q70 50 65 70 Q50 80 35 70 Q30 50 35 30Z" fill="#ff6b00" opacity="0.85"/>
+                                <path d="M42 38 Q50 32 58 38 Q60 50 58 62 Q50 68 42 62 Q40 50 42 38Z" fill="#0a0a0a"/>
+                                <path d="M48 45 L52 45 L50 55Z" fill="#ff6b00"/>
+                                <path d="M30 25 L35 35 M70 25 L65 35" stroke="#d4a853" stroke-width="2" stroke-linecap="round"/>
+                                <text x="50" y="92" text-anchor="middle" fill="#ff6b00" font-size="8" font-family="Sora" font-weight="700">FK</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold text-white tracking-wide">Fayaz Khanday</h3>
+                            <p class="text-lux-orange text-[10px] font-outfit tracking-[0.25em] uppercase mt-0.5">Salon & Mehndi Studio</p>
+                        </div>
+                    </div>
+                    <p class="text-white/30 text-sm leading-relaxed">
+                        Premium salon & mehndi studio in Pulwama, Kashmir. Delivering luxury grooming experiences with tradition and modern artistry by our expert female team.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-7">Quick Links</h4>
+                    <ul class="space-y-3.5">
+                        <li><a href="#home" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Home</a></li>
+                        <li><a href="#about" class="text-white/30 hover:text-lux-orange transition-colors text-sm">About</a></li>
+                        <li><a href="#team" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Our Team</a></li>
+                        <li><a href="#services" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Services</a></li>
+                        <li><a href="#gallery" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-7">Services</h4>
+                    <ul class="space-y-3.5">
+                        <li><a href="#services" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Hair Cutting</a></li>
+                        <li><a href="#services" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Bridal Makeup</a></li>
+                        <li><a href="#mehndi" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Mehndi Design</a></li>
+                        <li><a href="#services" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Beard Styling</a></li>
+                        <li><a href="#services" class="text-white/30 hover:text-lux-orange transition-colors text-sm">Hair Spa</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-7">Contact</h4>
+                    <ul class="space-y-3.5">
+                        <li class="flex items-center gap-3 text-white/30 text-sm"><i class="fas fa-map-marker-alt text-lux-orange text-xs"></i><span>Pulwama, Kashmir</span></li>
+                        <li class="flex items-center gap-3 text-white/30 text-sm"><i class="fas fa-phone text-lux-orange text-xs"></i><span>+91 98765 43210</span></li>
+                        <li class="flex items-center gap-3 text-white/30 text-sm"><i class="fas fa-envelope text-lux-orange text-xs"></i><span>fayazsalon@gmail.com</span></li>
+                        <li class="flex items-center gap-3 text-white/30 text-sm"><i class="fas fa-clock text-lux-orange text-xs"></i><span>9 AM - 9 PM Daily</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-5">
+                <p class="text-white/20 text-sm">
+                    © 2024 Fayaz Ahmad Khanday Salon. All rights reserved.
+                </p>
+                <div class="flex gap-7">
+                    <a href="#" class="text-white/20 hover:text-lux-orange transition-colors text-sm">Privacy Policy</a>
+                    <a href="#" class="text-white/20 hover:text-lux-orange transition-colors text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9149929160" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button id="lightboxClose" class="absolute top-6 right-6 w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:text-lux-orange transition-colors z-10">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+        <button id="lightboxPrev" class="absolute left-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:text-lux-orange transition-colors z-10">
+            <i class="fas fa-chevron-left text-xl"></i>
+        </button>
+        <button id="lightboxNext" class="absolute right-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:text-lux-orange transition-colors z-10">
+            <i class="fas fa-chevron-right text-xl"></i>
+        </button>
+        <img id="lightboxImg" src="" alt="Gallery Image">
+    </div>
+
+    <!-- Success Popup -->
+    <div id="successPopup" class="success-popup">
+        <div class="w-20 h-20 rounded-full gradient-orange flex items-center justify-center mx-auto mb-7 shadow-xl shadow-orange-500/30">
+            <i class="fas fa-check text-white text-3xl"></i>
+        </div>
+        <h3 class="font-playfair text-2xl font-bold text-white mb-3">Booking Confirmed!</h3>
+        <p class="text-white/50 mb-8 leading-relaxed">Thank you for choosing Fayaz Ahmad Khanday Salon. Our team will contact you shortly to confirm your appointment.</p>
+        <button id="closePopup" class="px-10 py-3.5 gradient-orange rounded-full text-white font-semibold hover:shadow-xl hover:shadow-orange-500/30 transition-all duration-300">
+            Great!
+        </button>
+    </div>
+
+    <div id="popupOverlay" class="fixed inset-0 bg-black/80 z-[1000] hidden opacity-0 transition-opacity duration-400"></div>
+
+    <script>
+        // ===== LOADER =====
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 1800);
+        });
+
+        // ===== PARTICLES =====
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 40; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.width = (Math.random() * 4 + 2) + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.background = Math.random() > 0.5 ? '#ff6b00' : '#d4a853';
+            particle.style.opacity = Math.random() * 0.4 + 0.15;
+            particle.style.animation = `particle-float ${Math.random() * 18 + 12}s linear infinite`;
+            particle.style.animationDelay = Math.random() * 15 + 's';
+            particlesContainer.appendChild(particle);
+        }
+
+        // ===== CURSOR GLOW =====
+        const cursorGlow = document.getElementById('cursorGlow');
+        let mouseX = 0, mouseY = 0, glowX = 0, glowY = 0;
+        document.addEventListener('mousemove', (e) => { mouseX = e.clientX; mouseY = e.clientY; });
+        function animateCursor() {
+            glowX += (mouseX - glowX) * 0.08;
+            glowY += (mouseY - glowY) * 0.08;
+            cursorGlow.style.left = glowX + 'px';
+            cursorGlow.style.top = glowY + 'px';
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        // ===== NAVBAR =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 60) {
+                navbar.classList.add('glass-strong');
+                navbar.style.borderBottom = '1px solid rgba(255,255,255,0.08)';
+            } else {
+                navbar.classList.remove('glass-strong');
+                navbar.style.borderBottom = 'none';
+                navbar.style.background = 'transparent';
+            }
+        });
+
+        // ===== MOBILE MENU =====
+        const mobileToggle = document.getElementById('mobileToggle');
+        const mobileClose = document.getElementById('mobileClose');
+        const mobileMenu = document.getElementById('mobileMenu');
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        });
+        mobileToggle.addEventListener('click', () => mobileMenu.classList.add('open'));
+        mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+
+        // ===== GSAP ANIMATIONS =====
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from('.hero-reveal', {
+            y: 70, opacity: 0, duration: 1.2, stagger: 0.25, ease: 'power3.out', delay: 2
+        });
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            gsap.fromTo(el, { y: 60, opacity: 0 }, {
+                y: 0, opacity: 1, duration: 1, ease: 'power3.out',
+                scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+            });
+        });
+
+        document.querySelectorAll('.reveal-left').forEach(el => {
+            gsap.fromTo(el, { x: -80, opacity: 0 }, {
+                x: 0, opacity: 1, duration: 1.2, ease: 'power3.out',
+                scrollTrigger: { trigger: el, start: 'top 82%' }
+            });
+        });
+
+        document.querySelectorAll('.reveal-right').forEach(el => {
+            gsap.fromTo(el, { x: 80, opacity: 0 }, {
+                x: 0, opacity: 1, duration: 1.2, ease: 'power3.out',
+                scrollTrigger: { trigger: el, start: 'top 82%' }
+            });
+        });
+
+        // ===== COUNTERS =====
+        document.querySelectorAll('.counter').forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-target'));
+            ScrollTrigger.create({
+                trigger: counter, start: 'top 88%',
+                onEnter: () => {
+                    gsap.to(counter, { innerHTML: target, duration: 2.5, snap: { innerHTML: 1 }, ease: 'power2.out' });
+                }
+            });
+        });
+
+        // ===== GALLERY FILTER =====
+        const galleryFilters = document.querySelectorAll('.gallery-filter');
+        const galleryItems = document.querySelectorAll('#galleryGrid .gallery-item');
+        galleryFilters.forEach(filter => {
+            filter.addEventListener('click', () => {
+                const category = filter.getAttribute('data-filter');
+                galleryFilters.forEach(f => {
+                    f.classList.remove('active', 'border-lux-orange/40');
+                    f.classList.add('border-white/8');
+                });
+                filter.classList.add('active', 'border-lux-orange/40');
+                filter.classList.remove('border-white/8');
+                galleryItems.forEach(item => {
+                    const show = category === 'all' || item.getAttribute('data-category') === category;
+                    gsap.to(item, { opacity: show ? 1 : 0, scale: show ? 1 : 0.85, duration: 0.5, display: show ? 'block' : 'none' });
+                });
+            });
+        });
+
+        // ===== LIGHTBOX =====
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        let currentImageIndex = 0;
+        const galleryImages = Array.from(document.querySelectorAll('.gallery-item img'));
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                currentImageIndex = index;
+                lightboxImg.src = galleryImages[index].src;
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        document.getElementById('lightboxClose').addEventListener('click', () => {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        lightbox.addEventListener('click', (e) => { if (e.target === lightbox) { lightbox.classList.remove('active'); document.body.style.overflow = ''; } });
+        document.getElementById('lightboxPrev').addEventListener('click', (e) => { e.stopPropagation(); currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length; lightboxImg.src = galleryImages[currentImageIndex].src; });
+        document.getElementById('lightboxNext').addEventListener('click', (e) => { e.stopPropagation(); currentImageIndex = (currentImageIndex + 1) % galleryImages.length; lightboxImg.src = galleryImages[currentImageIndex].src; });
+
+        // ===== TESTIMONIAL SLIDER =====
+        const testimonialTrack = document.getElementById('testimonialTrack');
+        const testimonialDots = document.querySelectorAll('.testimonial-dot');
+        let currentTestimonial = 0;
+        function updateTestimonial(index) {
+            currentTestimonial = index;
+            testimonialTrack.style.transform = `translateX(-${index * 100}%)`;
+            testimonialDots.forEach((dot, i) => {
+                dot.classList.toggle('bg-lux-orange', i === index);
+                dot.classList.toggle('bg-white/20', i !== index);
+            });
+        }
+        testimonialDots.forEach((dot, i) => dot.addEventListener('click', () => updateTestimonial(i)));
+        document.getElementById('testPrev').addEventListener('click', () => updateTestimonial((currentTestimonial - 1 + 4) % 4));
+        document.getElementById('testNext').addEventListener('click', () => updateTestimonial((currentTestimonial + 1) % 4));
+        setInterval(() => updateTestimonial((currentTestimonial + 1) % 4), 6000);
+
+        // ===== MEHNDI SLIDER =====
+        const mehndiSlider = document.getElementById('mehndiSlider');
+        document.getElementById('mehndiPrev').addEventListener('click', () => mehndiSlider.scrollBy({ left: -320, behavior: 'smooth' }));
+        document.getElementById('mehndiNext').addEventListener('click', () => mehndiSlider.scrollBy({ left: 320, behavior: 'smooth' }));
+
+       // ===== BOOKING FORM =====
+const bookingForm = document.getElementById('bookingForm');
+const successPopup = document.getElementById('successPopup');
+const popupOverlay = document.getElementById('popupOverlay');
+
+bookingForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const submitBtn = document.getElementById('submitBtn');
+
+    submitBtn.innerHTML =
+    '<i class="fas fa-spinner fa-spin"></i> Processing...';
+
+    submitBtn.disabled = true;
+
+    const formData = new FormData(bookingForm);
+
+    const response = await fetch(
+        "https://api.web3forms.com/submit",
+        {
+            method: "POST",
+            body: formData
+        }
+    );
+
+    const result = await response.json();
+
+    if (result.success) {
+
+        popupOverlay.classList.remove('hidden');
+
+        setTimeout(() => {
+            popupOverlay.classList.remove('opacity-0');
+        }, 10);
+
+        successPopup.classList.add('active');
+
+        bookingForm.reset();
+    }
+
+    submitBtn.innerHTML =
+    '<i class="fas fa-paper-plane"></i><span>Confirm Booking</span>';
+
+    submitBtn.disabled = false;
+});
+
+document.getElementById('closePopup').addEventListener('click', () => {
+    successPopup.classList.remove('active');
+    popupOverlay.classList.add('opacity-0');
+
+    setTimeout(() => popupOverlay.classList.add('hidden'), 400);
+});
+
+popupOverlay.addEventListener('click', () => {
+    successPopup.classList.remove('active');
+    popupOverlay.classList.add('opacity-0');
+
+    setTimeout(() => popupOverlay.classList.add('hidden'), 400);
+});
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // ===== SERVICE CARD TILT =====
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const rotateX = (y - rect.height/2) / 18;
+                const rotateY = (rect.width/2 - x) / 18;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-12px) scale(1.03)`;
+            });
+            card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+        });
+
+        // ===== SET MIN DATE =====
+        const dateInput = document.getElementById('bookDate');
+        dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+
+        // ===== KEYBOARD LIGHTBOX =====
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') { lightbox.classList.remove('active'); document.body.style.overflow = ''; }
+            if (e.key === 'ArrowLeft') { currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length; lightboxImg.src = galleryImages[currentImageIndex].src; }
+            if (e.key === 'ArrowRight') { currentImageIndex = (currentImageIndex + 1) % galleryImages.length; lightboxImg.src = galleryImages[currentImageIndex].src; }
+        });
+    </script>
+</body>
+</html>
